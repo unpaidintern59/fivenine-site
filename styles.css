@@ -1,0 +1,60 @@
+*{box-sizing:border-box}
+body{margin:0;width:100%;font-family:Montserrat,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;color:#111;background:#fff}
+.App{display:flex;flex-direction:column;align-items:center;min-height:100vh;overflow-x:hidden;width:100%}
+.header{display:flex;justify-content:space-around;align-items:center;width:100%;padding:14px 0 4px}
+.header ul{display:flex;margin:0;padding:0}
+.header li{list-style:none;padding:6px 12px}
+.header li a{color:#000;font-weight:500;text-decoration:none;text-transform:uppercase;transition:all .05s ease-in-out}
+.header li a:hover{color:#f89520;font-style:oblique;font-weight:900;text-decoration:underline 3px;text-underline-offset:3px}
+.FiveNineLogo{width:190px;height:auto;display:block}
+.hero{display:flex;flex-direction:column;align-items:center;width:100%}
+.tagline{font-weight:900;letter-spacing:.5px;margin-top:10px;font-size:1.05rem;transition:opacity .2s}
+.tagline.world{color:#f89520}
+.tv-wrap{position:relative;width:min(600px,92vw);aspect-ratio:1/1;margin-top:-70px;margin-bottom:-120px}
+.tv{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+.screen{position:absolute;left:11.5%;top:27%;width:57.8%;height:44.8%;z-index:1;background:#111;border-radius:40px;overflow:hidden}
+.screen iframe,.screen img{width:100%;height:100%;border:0;display:block;object-fit:cover}
+.screen a{display:block;width:100%;height:100%}
+.now-playing{font-size:.8rem;color:#555;text-align:center;max-width:560px;min-height:2.4em;padding:0 12px;margin-top:6px}
+.now-playing b{color:#111}
+.remote-cnt{display:flex;justify-content:space-evenly;align-items:center;width:400px;max-width:92vw}
+.remote-img{height:100px}
+.pill{border-radius:20px;padding:5px 10px;text-transform:uppercase;font-weight:900;opacity:.25;transition:opacity .2s}
+.pill.active{opacity:1}
+button{background:none;border:none;filter:saturate(0) opacity(.5);transition:all .1s ease-in-out;cursor:pointer}
+button:hover{transform:scale(1.1);filter:saturate(1) opacity(1)}
+button:hover:active{transform:scale(.9)}
+#remote{filter:none}
+.ticker{width:100%;overflow:hidden;margin:26px 0 10px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ticker-track{display:flex;width:max-content;animation:scroll 45s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.logo-btn{padding:0 22px}
+.logo-btn img{height:80px;width:auto;max-width:180px;object-fit:contain}
+.logo-btn.sel{filter:saturate(1) opacity(1)}
+.reel{width:min(1200px,94vw);margin:40px auto 10px}
+.reel h2{font-weight:900;text-transform:uppercase;letter-spacing:.5px;margin:0 0 4px;font-size:1.4rem}
+#world h2{color:#f89520}
+.reel .sub{margin:0 0 18px;font-weight:300;letter-spacing:1px;color:#555}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.card{all:unset;cursor:pointer;display:block;border-radius:14px;overflow:hidden;background:#fafafa;box-shadow:0 1px 0 #eee;transition:transform .12s}
+.card:hover{transform:translateY(-3px)}
+.thumb{position:relative;aspect-ratio:16/9;background:#000}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .yr{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.75);color:#fff;font-size:.72rem;font-weight:700;padding:2px 7px;border-radius:8px}
+.card .meta{padding:10px 12px 12px}
+.card .co{font-weight:800;font-size:.95rem}
+.card .t{font-size:.75rem;color:#555;margin-top:3px;line-height:1.3}
+.footer{margin:50px 0 30px;font-size:.85rem;color:#666;display:flex;align-items:center;gap:8px}
+.footer a{color:#666}
+.foot-icon{height:26px}
+@media (max-width:600px){
+  .FiveNineLogo{width:150px}
+  .tv-wrap{margin-top:-40px;margin-bottom:-70px}
+  .screen{border-radius:20px}
+  .logo-btn img{height:56px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .card .t{font-size:.7rem}
+}
+.logo-btn img[src*="trueanomaly"]{max-width:230px}
+.logo-btn img[src*="xai.svg"]{height:54px}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="description" content="FiveNine Ventures Official Website"/>
+<title>FiveNine Ventures</title>
+<link rel="icon" href="favicon.ico"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="App">
+  <header class="header">
+    <a href="/" class="brand"><img src="assets/fivenine_logo_lockup.png" class="FiveNineLogo" alt="FiveNine Ventures"/></a>
+    <ul><li><a href="mailto:mike@fiveninevc.com">Contact</a></li></ul>
+  </header>
+
+  <main class="hero">
+    <span id="tagline" class="tagline">OBVIOUS TO INSIDERS</span>
+    <div class="tv-wrap">
+      <div class="screen" id="screen"></div>
+      <img src="assets/awaacc.png" class="tv" alt="" />
+    </div>
+    <div class="now-playing" id="nowPlaying"></div>
+    <div class="remote-cnt">
+      <span id="thenLabel" class="pill active">THEN</span>
+      <button id="remote" aria-label="Switch between then and now"><img src="assets/remote.png" class="remote-img" alt=""/></button>
+      <span id="nowLabel" class="pill">NOW</span>
+    </div>
+
+    <div class="ticker" aria-label="Portfolio companies">
+      <div class="ticker-track" id="ticker"></div>
+    </div>
+  </main>
+
+  <section class="reel" id="insiders">
+    <h2>Obvious to insiders</h2>
+    <p class="sub">Where they started: tiny, early, easy to overlook.</p>
+    <div class="grid" id="gridEarly"></div>
+  </section>
+
+  <section class="reel" id="world">
+    <h2>Obvious to the rest of the world</h2>
+    <p class="sub">Where they went.</p>
+    <div class="grid" id="gridMature"></div>
+  </section>
+
+  <footer class="footer">
+    <img src="assets/fivenine_icon.png" alt="" class="foot-icon"/>
+    <span>FiveNine Ventures</span> · <a href="mailto:mike@fiveninevc.com">mike@fiveninevc.com</a>
+  </footer>
+</div>
+<script src="companies.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
